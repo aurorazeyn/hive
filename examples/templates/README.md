@@ -35,4 +35,5 @@ uv run python -m exports.my_marketing_agent --input '{"product_description": "..
 
 | Template | Description |
 |----------|-------------|
+| [learning_platform](learning_platform/) | Self-teaching platform with diagnosis, self-explanation prompts, practice generation, and mastery evaluation |
 | [marketing_agent](marketing_agent/) | Multi-channel marketing content generator with audience analysis, content generation, and editorial review nodes |
