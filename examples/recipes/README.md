@@ -24,4 +24,5 @@ Each recipe is a markdown file (or folder with a markdown file) containing:
 
 | Recipe | Description |
 |--------|-------------|
+| [learning_platform](learning_platform/) | Self-teaching platform that guides learners through self-explanation, practice, and mastery checks |
 | [marketing_agent](marketing_agent/) | Multi-channel marketing content generator with audience analysis and A/B copy variants |
